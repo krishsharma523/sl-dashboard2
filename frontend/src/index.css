@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --surface: #ffffff; }
+.recharts-wrapper { max-width: 100%; }
+html, body, #root { height: 100%; }
